@@ -1,1 +1,1 @@
-Welcome to the PointCard wiki!
+[前往使用手册引导页面](首页)，或从右侧选择您希望的项目
